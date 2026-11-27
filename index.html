@@ -15,15 +15,15 @@
 <meta property="og:site_name" content="Шиномонтажная мастерская">
 <meta property="og:title" content="Шиномонтаж в Липецке">
 <meta property="og:description" content="Переобувка, балансировка, ремонт проколов. Запись по телефону и в мессенджерах.">
-<meta property="og:image" content="og.jpg">
+<meta property="og:image" content="assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" as="image" href="hero-m.webp" media="(max-width: 860px)" fetchpriority="high">
-<link rel="preload" as="image" href="hero.webp" media="(min-width: 861px)" fetchpriority="high">
-<link rel="preload" as="font" type="font/woff2" href="unbounded-cyrillic.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="manrope-cyrillic.woff2" crossorigin>
-<link rel="stylesheet" href="fonts.css">
+<link rel="preload" as="image" href="assets/hero-m.webp" media="(max-width: 860px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero.webp" media="(min-width: 861px)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/unbounded-cyrillic.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/manrope-cyrillic.woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
 <link rel="stylesheet" href="vibe.css">
 <style>
   /* ---- тема: шесть цветов, два шрифта --------------------------------- */
@@ -253,7 +253,7 @@
   <header class="bar">
     <a class="bar__mark" href="#top"><i aria-hidden="true"></i>Шиномонтажная мастерская</a>
     <nav class="bar__right" aria-label="Быстрые ссылки">
-      <a class="bar__tel" href="tel:+79508046868">+7 950 804-68-68</a>
+      <a class="bar__tel" href="tel:+79036439865">+7 (903) 643-9865</a>
       <a class="v-btn v-btn--ghost" href="#ceny">Цены</a>
       <a class="v-btn" href="#zapis">Записаться</a>
     </nav>
@@ -266,14 +266,14 @@
       <div data-v-stage>
         <div class="v-layer hero__back" data-v-parallax="-0.9">
           <picture>
-            <source media="(max-width: 860px)" srcset="hero-m.webp">
-            <img src="hero.webp" alt="" width="1920" height="1067" fetchpriority="high">
+            <source media="(max-width: 860px)" srcset="assets/hero-m.webp">
+            <img src="assets/hero.webp" alt="" width="1920" height="1067" fetchpriority="high">
           </picture>
         </div>
         <div class="v-layer hero__wheel" data-v-parallax="-0.35">
           <picture>
-            <source media="(max-width: 600px)" srcset="wheel-480.webp">
-            <img src="wheel-900.webp" alt="" width="900" height="1210" decoding="async">
+            <source media="(max-width: 600px)" srcset="assets/wheel-480.webp">
+            <img src="assets/wheel-900.webp" alt="" width="900" height="1210" decoding="async">
           </picture>
         </div>
         <div class="hero__floor" aria-hidden="true"></div>
@@ -345,25 +345,59 @@
 
           <div class="tariff" role="table" aria-label="Переобувка комплекта из четырёх колёс по радиусу">
             <div class="tariff__row tariff__row--head" role="row"><span role="columnheader">Радиус</span><span role="columnheader">Легковые</span><span role="columnheader">Кроссоверы и внедорожники</span></div>
-            <div class="tariff__row" role="row"><span role="cell">R13–R15</span><span class="price v-nums" role="cell">уточнить</span><span class="none" role="cell">–</span></div>
-            <div class="tariff__row" role="row"><span role="cell">R16</span><span class="price v-nums" role="cell">уточнить</span><span class="price v-nums" role="cell">уточнить</span></div>
-            <div class="tariff__row" role="row"><span role="cell">R17–R18</span><span class="price v-nums" role="cell">уточнить</span><span class="price v-nums" role="cell">уточнить</span></div>
-            <div class="tariff__row" role="row"><span role="cell">R19–R20</span><span class="price v-nums" role="cell">уточнить</span><span class="price v-nums" role="cell">уточнить</span></div>
-            <div class="tariff__row" role="row"><span role="cell">R21–R22</span><span class="price v-nums" role="cell">уточнить</span><span class="price v-nums" role="cell">уточнить</span></div>
+            <div class="tariff__row" role="row"><span role="cell">R13–R15</span><span class="price v-nums" role="cell">2 000₽</span><span class="none" role="cell">–</span></div>
+            <div class="tariff__row" role="row"><span role="cell">R16</span><span class="price v-nums" role="cell">2 800₽</span><span class="price v-nums" role="cell">3 400₽</span></div>
+            <div class="tariff__row" role="row"><span role="cell">R17–R18</span><span class="price v-nums" role="cell">3 800₽</span><span class="price v-nums" role="cell">4 600₽</span></div>
+            <div class="tariff__row" role="row"><span role="cell">R19–R20</span><span class="price v-nums" role="cell">4 800₽</span><span class="price v-nums" role="cell">5 800₽</span></div>
+            <div class="tariff__row" role="row"><span role="cell">R21–R22</span><span class="price v-nums" role="cell">6 000₽</span><span class="price v-nums" role="cell">7 200₽</span></div>
           </div>
           <p class="services__incl"><b>В цену комплекта входит:</b> снять четыре колеса, перебортировать, отбалансировать, поставить, грузики.</p>
 
+          <div class="calculator" style="margin-top: var(--v-8); padding: var(--v-6); background: var(--v-surface); border-radius: var(--v-radius); border: 1px solid var(--v-hair-strong);">
+            <h3 class="v-label" style="margin-bottom: var(--v-4);">Рассчитайте стоимость</h3>
+            <div style="display: grid; gap: var(--v-4);">
+              <div>
+                <label class="v-label" for="calc-radius">Выберите радиус колеса:</label>
+                <select id="calc-radius" style="width: 100%; font: inherit; font-size: var(--v-t-base); color: var(--v-ink); background: var(--v-canvas); border: 1px solid var(--v-hair-strong); border-radius: 8px; padding: 0.8em 1.2em; min-height: 2.75rem; outline: none; cursor: pointer;">
+                  <option value="">— Выберите радиус —</option>
+                  <option value="r13-15">R13–R15 (легковые)</option>
+                  <option value="r16-light">R16 (легковые)</option>
+                  <option value="r16-suv">R16 (кроссоверы)</option>
+                  <option value="r17-18-light">R17–R18 (легковые)</option>
+                  <option value="r17-18-suv">R17–R18 (кроссоверы)</option>
+                  <option value="r19-20-light">R19–R20 (легковые)</option>
+                  <option value="r19-20-suv">R19–R20 (кроссоверы)</option>
+                  <option value="r21-22-light">R21–R22 (легковые)</option>
+                  <option value="r21-22-suv">R21–R22 (кроссоверы)</option>
+                </select>
+              </div>
+              <div>
+                <label class="v-label" for="calc-qty">Количество колес:</label>
+                <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: var(--v-2);">
+                  <button type="button" class="qty-btn" data-qty="1" style="padding: var(--v-3); background: var(--v-canvas); border: 1px solid var(--v-hair-strong); border-radius: 8px; color: var(--v-ink); cursor: pointer; font-weight: 600; transition: all 0.2s;">1 колесо</button>
+                  <button type="button" class="qty-btn" data-qty="2" style="padding: var(--v-3); background: var(--v-canvas); border: 1px solid var(--v-hair-strong); border-radius: 8px; color: var(--v-ink); cursor: pointer; font-weight: 600; transition: all 0.2s;">2 колеса</button>
+                  <button type="button" class="qty-btn" data-qty="4" style="padding: var(--v-3); background: var(--v-canvas); border: 1px solid var(--v-hair-strong); border-radius: 8px; color: var(--v-ink); cursor: pointer; font-weight: 600; transition: all 0.2s;">4 колеса</button>
+                </div>
+              </div>
+              <div id="calc-result" style="padding: var(--v-4); background: rgb(242 169 59 / 0.1); border-radius: 8px; border-left: 3px solid var(--v-accent); text-align: center;">
+                <p class="v-label" style="margin-bottom: var(--v-2);">Стоимость</p>
+                <p class="v-display" style="font-size: var(--v-t-2xl); color: var(--v-accent);" id="calc-price">Выберите радиус</p>
+              </div>
+              <a href="#zapis" class="v-btn" style="text-align: center; background: var(--v-accent); color: var(--v-accent-ink); border: 0; padding: 0.8em 1.6em; border-radius: 8px; font-weight: 600; cursor: pointer; text-decoration: none;">Записаться на эту услугу</a>
+            </div>
+          </div>
+
           <ul class="services__list">
-            <li><h3>Комплект на дисках, без перебортировки</h3><p>Второй комплект уже на дисках: снять, поставить, отбалансировать.</p><span class="price v-nums">уточнить</span></li>
-            <li><h3>Run-flat и низкий профиль</h3><p>Жёсткая боковина, монтаж дольше и аккуратнее к дискам.</p><span class="price v-nums">+уточнить<small>к цене радиуса</small></span></li>
-            
-            <li><h3>Ремонт прокола</h3><p>Жгут снаружи или заплатка изнутри. Скажем честно, если шину уже не спасти.</p><span class="price v-nums">уточнить</span></li>
-            <li><h3>Датчики давления и вентили</h3><p>Проверка и обучение TPMS после переобувки,. Замена вентиля или датчика.</p><span class="price v-nums">уточнить</span></li>
-            <li><h3>Сезонное хранение</h3><p>Хранение комплекта между сезонами.</p><span class="price v-nums">уточнить<small>за сезон</small></span></li>
+            <li><h3>Комплект на дисках, без перебортировки</h3><p>Второй комплект уже на дисках: снять, поставить, отбалансировать.</p><span class="price v-nums">1 200₽</span></li>
+            <li><h3>Run-flat и низкий профиль</h3><p>Жёсткая боковина, монтаж дольше и аккуратнее к дискам.</p><span class="price v-nums">+600₽<small>к цене радиуса</small></span></li>
+
+            <li><h3>Ремонт прокола</h3><p>Жгут снаружи или заплатка изнутри. Скажем честно, если шину уже не спасти.</p><span class="price v-nums">250₽</span></li>
+            <li><h3>Датчики давления и вентили</h3><p>Проверка и обучение TPMS после переобувки,. Замена вентиля или датчика.</p><span class="price v-nums">400₽</span></li>
+            <li><h3>Сезонное хранение</h3><p>Хранение комплекта между сезонами.</p><span class="price v-nums">1 500₽<small>за сезон</small></span></li>
           </ul>
         </div>
         <figure class="services__fig" data-v-reveal="up" data-v-reveal-at="0.12 0.45">
-          <img src="stack.webp" alt="Комплект зимних шин на стеллаже хранения" width="1200" height="1600" loading="lazy" decoding="async">
+          <img src="assets/stack.webp" alt="Комплект зимних шин на стеллаже хранения" width="1200" height="1600" loading="lazy" decoding="async">
           <figcaption>Ваш комплект на стеллаже, а не в багажнике до весны</figcaption>
         </figure>
       </div>
@@ -373,7 +407,7 @@
     <section data-v-act="pin" data-v-span="2.8" data-v-drift="#0d1016" aria-label="Как проходит переобувка">
       <div data-v-stage>
         <div class="v-layer steps__img" data-v-parallax="-0.5">
-          <img src="balance.webp" alt="" width="1920" height="1067" loading="lazy" decoding="async">
+          <img src="assets/balance.webp" alt="" width="1920" height="1067" loading="lazy" decoding="async">
         </div>
         <div class="v-scrim v-scrim--lead" aria-hidden="true"></div>
         <div class="v-copy v-copy--lead steps__copy" data-v-cue="0 0.28 0 0.05">
@@ -405,13 +439,13 @@
             <div class="book__alt">
               <span class="v-label">Или так</span>
               <!-- ДЕМО: мессенджеры ведут на контакты из demo-contacts.json (WhatsApp и VK там пока не заполнены) -->
-              <a class="v-btn v-btn--ghost" href="https://t.me/VolinguTwin" target="_blank" rel="noopener">Написать в Telegram</a>
+              <a class="v-btn v-btn--ghost" href="https://t.me/twin_volingu" target="_blank" rel="noopener">Написать в Telegram</a>
               <a class="v-btn v-btn--ghost" href="https://max.ru/id4824100120_biz" target="_blank" rel="noopener">Написать в Max</a>
-              <a class="v-btn v-btn--ghost" href="tel:+79508046868">Позвонить</a>
+              <a class="v-btn v-btn--ghost" href="tel:+79036439865">Позвонить</a>
             </div>
           </div>
           <div class="close__meta" data-v-in data-v-stagger="60">
-            <a class="close__tel" href="tel:+79508046868">+7 950 804-68-68</a>
+            <a class="close__tel" href="tel:+79036439865">+7 (903) 643-9865</a>
             <span>Липецк</span>
             
             
@@ -421,7 +455,7 @@
         <footer class="foot">
           <span>Шиномонтажная мастерская · Липецк</span>
           <ul class="foot__msg" aria-label="Мессенджеры">
-            <li><a href="https://t.me/VolinguTwin" target="_blank" rel="noopener">Telegram</a></li>
+            <li><a href="https://t.me/twin_volingu" target="_blank" rel="noopener">Telegram</a></li>
             <li><a href="https://max.ru/id4824100120_biz" target="_blank" rel="noopener">Max</a></li>
           </ul>
           <ul class="foot__legal" aria-label="Юридическая информация">
@@ -461,7 +495,53 @@
     tick();
   })();
 
+  // Калькулятор стоимости переобувки
+  (function () {
+    var prices = {
+      'r13-15': 2000,
+      'r16-light': 2800,
+      'r16-suv': 3400,
+      'r17-18-light': 3800,
+      'r17-18-suv': 4600,
+      'r19-20-light': 4800,
+      'r19-20-suv': 5800,
+      'r21-22-light': 6000,
+      'r21-22-suv': 7200
+    };
+    var radiusSelect = document.getElementById('calc-radius');
+    var qtyBtns = document.querySelectorAll('.qty-btn');
+    var resultEl = document.getElementById('calc-price');
+    var currentQty = 4;
+
+    function updatePrice() {
+      var radius = radiusSelect.value;
+      if (!radius) {
+        resultEl.textContent = 'Выберите радиус';
+        return;
+      }
+      var priceFor4 = prices[radius];
+      var pricePerWheel = priceFor4 / 4;
+      var total = pricePerWheel * currentQty;
+      resultEl.textContent = total.toLocaleString('ru-RU') + '₽';
+    }
+
+    radiusSelect.addEventListener('change', updatePrice);
+    qtyBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        qtyBtns.forEach(function (b) { b.style.background = 'var(--v-canvas)'; b.style.borderColor = 'var(--v-hair-strong)'; b.style.color = 'var(--v-ink)'; });
+        currentQty = parseInt(btn.dataset.qty);
+        btn.style.background = 'var(--v-accent)';
+        btn.style.borderColor = 'var(--v-accent)';
+        btn.style.color = 'var(--v-accent-ink)';
+        updatePrice();
+      });
+    });
+
+    // Выбрать 4 колеса по умолчанию
+    qtyBtns[2].click();
+  })();
+
 </script>
-<a class="m-call" href="tel:+79508046868">Позвонить: +7 950 804-68-68</a>
+<a class="m-call" href="tel:+79036439865">Позвонить: +7 (903) 643-9865</a>
 </body>
 </html>
